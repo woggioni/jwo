@@ -1,7 +1,6 @@
 package net.woggioni.jwo;
 
 import lombok.AccessLevel;
-import lombok.Builder;
 import lombok.RequiredArgsConstructor;
 import lombok.SneakyThrows;
 import lombok.extern.slf4j.Slf4j;
@@ -17,7 +16,7 @@ import static net.woggioni.jwo.JWO.optional2Stream;
 import static net.woggioni.jwo.JWO.streamCat;
 
 @Slf4j
-@Builder(builderMethodName = "", builderClassName = "Builder")
+@lombok.Builder(builderMethodName = "", builderClassName = "Builder")
 @RequiredArgsConstructor(access = AccessLevel.PRIVATE)
 public class Application {
     private final String name;
